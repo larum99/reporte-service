@@ -2,8 +2,6 @@ server:
   port: 8093
 
 spring:
-  webflux:
-    base-path: /reporte-service
   application:
     name: reporte-service
   data:
@@ -96,8 +94,6 @@ resilience4j:
 springdoc:
   api-docs:
     enabled: true
-  swagger-ui:
-    path: /swagger-ui.html
 
 services:
   bootcamp:
